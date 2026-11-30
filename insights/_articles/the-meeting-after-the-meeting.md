@@ -1,8 +1,8 @@
 ---
 slug: the-meeting-after-the-meeting
 title: "The Meeting After the Meeting"
-titleTag: "The Meeting After the Meeting: What Happens When the Hallway Is More Honest Than the Room | Scaling Minds"
-description: "52% of senior executives say significant decisions happen outside formal meetings. Here's what the meeting after the meeting is telling you about your leadership team and what to do about it."
+titleTag: "The Meeting After the Meeting: What It Tells You About Your Team"
+description: "52% of executives say real decisions happen outside the meeting. If the parking lot conversation is more honest than the conference room, that's a diagnostic."
 author: "Andy Hite"
 datePublished: 2026-06-23
 category: "Insight"

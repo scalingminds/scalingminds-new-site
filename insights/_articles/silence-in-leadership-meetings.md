@@ -1,8 +1,8 @@
 ---
 slug: silence-in-leadership-meetings
 title: "What Silence in a Leadership Meeting Actually Means"
-titleTag: "What Silence in a Leadership Meeting Actually Means | Scaling Minds"
-description: "Silence in a leadership meeting is almost never agreement. It's a calculation. Here's what the research says silence is actually telling you and the four types that require completely different responses."
+titleTag: "Silence in Leadership Meetings: What It Actually Means"
+description: "Heads nodding, nobody contradicting, everyone seems on board. Then weeks later the decision doesn't stick. The objection was never raised in the room."
 author: "Andy Hite"
 datePublished: 2026-06-23
 category: "Insight"

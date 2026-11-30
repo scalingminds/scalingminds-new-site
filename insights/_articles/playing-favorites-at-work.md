@@ -1,8 +1,8 @@
 ---
 slug: playing-favorites-at-work
 title: "Your Favorite Is Making You Blind"
-titleTag: "Playing Favorites at Work: What It Actually Costs Your Team | Scaling Minds"
-description: "Nearly 9 in 10 employees say they've witnessed favoritism at work. Here's what it's actually costing your leadership team and why the CEO is usually the last to know."
+titleTag: "Playing Favorites at Work: Why the CEO Is Always the Last to Know"
+description: "Everyone in the room knows who the CEO's favorite is. When one person gets more latitude than everyone else, people stop raising problems. 9 in 10 employees have seen it."
 category: "Insight"
 dek: "Nearly 9 in 10 employees say they've witnessed favoritism at work. Here's what it's actually costing your leadership team and why the CEO is usually the last to know."
 datePublished: 2026-06-23

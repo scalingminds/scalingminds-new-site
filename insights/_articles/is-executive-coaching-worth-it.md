@@ -1,8 +1,8 @@
 ---
 slug: is-executive-coaching-worth-it
 title: "Is Executive Coaching Worth It? What the Research Actually Shows"
-titleTag: "Is Executive Coaching Worth It? What the Research Actually Shows | Scaling Minds"
-description: "86% of organizations that tracked coaching ROI at least broke even. But average ROI hides the real question: whether the conditions for a strong return are present in your situation."
+titleTag: "Is Executive Coaching Worth It? Wrong Question."
+description: "Average ROI is 5.7x. But averages hide the real question: whether the conditions for a strong return are present in your specific situation."
 author: "Andy Hite"
 datePublished: 2026-06-23
 category: "Insight"

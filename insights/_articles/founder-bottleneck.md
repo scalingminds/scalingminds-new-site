@@ -1,8 +1,8 @@
 ---
 slug: founder-bottleneck
 title: "The Founder Bottleneck: Why Everything in Your Company Runs Through You"
-titleTag: "The Founder Bottleneck: When Everything Runs Through You"
-description: "Why growth stalls when every decision routes through the founder, and how to build a leadership team that runs without you in the room."
+titleTag: "The Founder Bottleneck: How to Tell If It's You"
+description: "Your team waits for you to decide. You take a week off and the important stuff pauses. That's a leadership team that can't carry weight without you."
 author: "Andy Hite"
 datePublished: 2026-01-09
 order: 1

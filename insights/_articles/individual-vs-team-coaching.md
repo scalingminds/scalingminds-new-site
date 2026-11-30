@@ -1,8 +1,8 @@
 ---
 slug: individual-vs-team-coaching
 title: "Individual Coaching and Team Coaching Are Not the Same Work"
-titleTag: "Individual Coaching vs. Team Coaching: What's the Difference? | Scaling Minds"
-description: "Individual and team coaching are not bigger and smaller versions of the same thing. Andy Hite explains the real difference, and why buying the wrong one for your situation is a common and expensive mistake."
+titleTag: "Individual vs. Team Coaching: Most Organizations Buy the Wrong One"
+description: "Individual coaching changes one leader. Team coaching changes how they work together. Buying the wrong one is an expensive mistake you don't realize until it's done."
 author: "Andy Hite"
 datePublished: 2026-06-23
 category: "Insight"

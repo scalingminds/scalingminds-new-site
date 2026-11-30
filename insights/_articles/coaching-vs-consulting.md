@@ -1,8 +1,8 @@
 ---
 slug: coaching-vs-consulting
 title: "Coaching vs. Consulting: What's the Difference and Which One Do You Need?"
-titleTag: "Coaching vs. Consulting: What's the Difference? | Scaling Minds"
-description: "Coaching and consulting look similar from the outside and produce completely different outcomes. Andy Hite on the actual distinction, and why buying the wrong one is an expensive mistake most organizations make once."
+titleTag: "Coaching vs. Consulting: Which One Does Your Situation Need?"
+description: "If you don't know which one your situation actually calls for, the engagement is set up to fail before it starts. They look similar and produce completely different outcomes."
 author: "Andy Hite"
 datePublished: 2026-06-23
 category: "Insight"

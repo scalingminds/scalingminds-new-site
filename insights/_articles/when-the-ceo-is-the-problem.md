@@ -1,8 +1,8 @@
 ---
 slug: when-the-ceo-is-the-problem
 title: "When the CEO Is the Problem"
-titleTag: "When the CEO Is the Problem | Scaling Minds"
-description: "95% of people believe they're self-aware. Only 10-15% actually are. Here's what happens when a CEO's blind spots become the operating norms of an entire organization and what changes it."
+titleTag: "When the CEO Is the Problem (And Doesn't Know It)"
+description: "95% of people believe they're self-aware. Only 10-15% actually are. A CEO's blind spots become the operating norms of the whole organization."
 author: "Andy Hite"
 datePublished: 2026-06-23
 category: "Insight"
