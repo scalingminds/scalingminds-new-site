@@ -72,6 +72,8 @@ First signs show up fast, within a couple of months, if the senior person genuin
 
 A strong hire helps and is never enough by itself. New people adopt the room's rules within about a quarter, because they're smart and the rules are easy to read. I've watched candid, direct executives go quiet within months of joining a low-trust team. Change the rules and a good hire accelerates everything. Skip that and the team absorbs the hire.
 
+**Related:** [When Two of Your Senior Leaders Can't Work Together](/when-two-executives-cant-work-together) · [Your Team Already Knows Who Needs to Go](/loyal-executive-outgrown-role)
+
 ---
 
 *Andy Hite is the founder of Scaling Minds and creator of the Six Shifts, a leadership operating system for executive teams at growing privately held companies. © Scaling Minds*

@@ -60,7 +60,7 @@ You've read plenty of three-step plans and you're still the bottleneck, so here'
 
 The bottleneck took years to build. It doesn't break in a month, but it breaks. The CEOs who've done it describe the change the same way: I stopped being the place where decisions go and started building the place where decisions happen.
 
-**Related:** [Micromanagement](/micromanagement)
+**Related:** [Micromanagement](/micromanagement) · [Your Team Already Knows Who Needs to Go](/loyal-executive-outgrown-role) · [Your Leadership Team Isn't a Team](/leadership-team-silos)
 
 ## Common Questions
 

@@ -68,6 +68,8 @@ Because the person with the most power in the room has the least visibility into
 
 Defined by Morrison and Milliken in 2000 as the collective withholding of information about potential problems, not individual reticence but a shared belief built over time that speaking up isn't worth it. It's a system-level phenomenon shaped primarily by leadership behavior, and it tends to build slowly in conditions that feel normal until the consequences become visible.
 
+**Related:** [When Two of Your Senior Leaders Can't Work Together](/when-two-executives-cant-work-together) · [Your Leadership Team Isn't a Team](/leadership-team-silos)
+
 ---
 
 *Andy Hite is the founder of Scaling Minds and creator of the Six Shifts, a leadership operating system for executive teams at growing privately held companies. © Scaling Minds*
