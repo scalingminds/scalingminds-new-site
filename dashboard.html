@@ -288,16 +288,10 @@
 
 <script>
   // ─── CONFIG ───────────────────────────────────────────────────────────────
-  // Password stored in the HTML — change this before deploying.
-  // For higher security, replace with a Supabase authenticated session.
-  const DASHBOARD_PASSWORD = "scaling2026";
-
-  const SUPABASE_URL = "https://rlooznqhjwgrukjozdfc.supabase.co";
-  // Use the anon key here — RLS allows authenticated reads.
-  // To use anon key for dashboard, temporarily adjust RLS or use service role via a proxy.
-  // For simplicity in a workshop context, we use the service role key directly.
-  // WARNING: In production, proxy through a serverless function instead.
-  const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJsb296bnFoandncnVram96ZGZjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ1NzQxMjQsImV4cCI6MjA5MDE1MDEyNH0.tQcI6a-Gtl3ZokCrHEiYgpXvCqpZz9a9saZWg0XfR6c";
+  // The password is checked on the server (Supabase edge function ownership-dashboard).
+  // Responses are read there with the service role; this page never touches the table.
+  const DASHBOARD_FN = "https://rlooznqhjwgrukjozdfc.supabase.co/functions/v1/ownership-dashboard";
+  let dashboardPassword = "";
 
   const BANDS = [
     { max: 8,  label: "Low",        cls: "band-low" },
@@ -328,15 +322,24 @@
   };
 
   // ─── AUTH ─────────────────────────────────────────────────────────────────
-  function checkPassword() {
+  async function checkPassword() {
     const val = document.getElementById("pwd-input").value;
-    if (val === DASHBOARD_PASSWORD) {
-      document.getElementById("auth-gate").style.display = "none";
-      document.getElementById("dashboard").style.display = "block";
-      loadData();
-    } else {
-      document.getElementById("auth-error").style.display = "block";
-    }
+    document.getElementById("auth-error").style.display = "none";
+    try {
+      const res = await fetch(DASHBOARD_FN, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password: val, check_only: true }),
+      });
+      if (res.ok) {
+        dashboardPassword = val;
+        document.getElementById("auth-gate").style.display = "none";
+        document.getElementById("dashboard").style.display = "block";
+        loadData();
+        return;
+      }
+    } catch (err) { /* fall through to error */ }
+    document.getElementById("auth-error").style.display = "block";
   }
 
   document.getElementById("pwd-input").addEventListener("keydown", e => {
@@ -351,19 +354,18 @@
     document.getElementById("session-label").textContent = `Session: ${sessionId} — Loading…`;
     document.getElementById("dim-cards").innerHTML = `<p class="loading">Fetching responses…</p>`;
 
-    const url = `${SUPABASE_URL}/rest/v1/ownership_assessments?session_id=eq.${encodeURIComponent(sessionId)}&select=*`;
-
     let rows;
     try {
-      const res = await fetch(url, {
-        headers: {
-          "apikey": SUPABASE_ANON_KEY,
-          "Authorization": `Bearer ${SUPABASE_ANON_KEY}`,
-        }
+      const res = await fetch(DASHBOARD_FN, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password: dashboardPassword, session_id: sessionId }),
       });
-      rows = await res.json();
+      const body = await res.json();
+      if (!res.ok) throw new Error(body.error || "Request failed");
+      rows = body.rows || [];
     } catch (err) {
-      document.getElementById("dim-cards").innerHTML = `<p style="color:#e74c3c">Failed to load data. Check your Supabase key and RLS settings.</p>`;
+      document.getElementById("dim-cards").innerHTML = `<p style="color:#e74c3c">Failed to load data. Refresh and enter the password again.</p>`;
       return;
     }
 
